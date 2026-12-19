@@ -1,0 +1,21 @@
+{
+  "total_raw_rows": 23486,
+  "missing_review_text_rows": 845,
+  "missing_rating_rows": 0,
+  "usable_rows_before_dedup": 22641,
+  "exact_duplicate_text_rows": 7,
+  "conflicting_label_duplicate_texts": 0,
+  "leaked_exact_duplicates_in_naive_split_test": 0,
+  "rows_after_dedup_and_conflict_removal": 22634,
+  "near_duplicate_60char_prefix_rows": 16,
+  "explicit_star_rating_mentions_in_text": 46,
+  "explicit_star_rating_mention_pct": 0.2,
+  "unique_clothing_ids": 1177,
+  "overlapping_clothing_ids_stratified_split": 467,
+  "test_clothing_id_overlap_pct": 81.08,
+  "has_timestamp_column": false,
+  "excluded_target_derived_columns": [
+    "Rating",
+    "Recommended IND"
+  ]
+}

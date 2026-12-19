@@ -1,0 +1,587 @@
+{
+  "llm_evaluation_status": "skipped_no_api_key",
+  "status_note": "No LLM_API_KEY was configured when this evaluation ran. Add a Gemini API key to .env and re-run `python scripts/run_evaluation.py` to populate actual LLM sentiment metrics, latency, and API cost.",
+  "eval_sample_file": "manual_eval_sample.csv",
+  "n_examples": 60,
+  "ml_model": {
+    "n_examples": 60,
+    "invalid_predictions": 0,
+    "valid_output_rate": 1.0,
+    "accuracy": 0.6833,
+    "macro_precision": 0.67,
+    "macro_recall": 0.6833,
+    "macro_f1": 0.6696,
+    "weighted_f1": 0.6696,
+    "matrix_labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "confusion_matrix": [
+      [
+        13,
+        5,
+        2
+      ],
+      [
+        7,
+        9,
+        4
+      ],
+      [
+        0,
+        1,
+        19
+      ]
+    ],
+    "model_version": "tfidf-logreg-bigram_keep_punct_balanced",
+    "avg_latency_ms": 1.0721,
+    "total_latency_ms": 64.327,
+    "estimated_cost_per_prediction_usd": 0.0,
+    "total_cost_usd": 0.0
+  },
+  "llm_model": null,
+  "agreement_breakdown": null,
+  "details": [
+    {
+      "text": "I ordered this dress in a size 8, my normal size at retailer. it is a lovely dress and so feminine, but it is incorrectly sized. i couldn't begin to button it. i reordered it in size 12 if that tells you anything. buyer beware. unless you a...",
+      "true_label": "negative",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.7927,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I wish i had read the reviews before purchasing online. i love how this top looks online but when i tried on the small that i ordered, it was comical. so so boxy. literally, shaped like a square. it must be pinned back on this model. maybe ...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.688,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Looks great, the material feels great but when i put this dress on for the first time today it fell apart at the seams in the rib cage area. total disappointment! i had purchased this on sale for my graduation and was getting ready to walk ...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.6246,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I ordered this tee despite the price. the fabric is very thin and the quality was poor. nice concept for a tee, but failed in quality and value. it was returned.",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.6228,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This is a cute top but it runs pretty big. order a size down. the material is like a thick gauze almost, so i'd definitely wear a tank under.",
+      "true_label": "negative",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.5035,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I am of average height, but these pants are so long!! i considered altering them because i like the print, but i don't think it's worth the effort for workout attire so they're going back. shame!!",
+      "true_label": "negative",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.6041,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This would have been a cute top but the shoulder seams come halfway down the arm and give it a really weird shape. it looks smooth and fine on the model but in real life they stick out and make you look boxy. too bad!",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.7552,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "While i thought it looked really pretty on the hanger, when i tried it on it just felt like a mess. perhaps it suits other personalities and bodies. i hated that the zipper was in the front; i personally find it tacky and gawdy. while the p...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.7093,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Unforgiving to even your smallest imperfections.",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.4824,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Retailer has incredible service, and so they let me return this dress even after having worn it. however, this dress cannot be cleaned. i saw a stain on it after the first use, so i first tried hand washing it. however, the black part of th...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.8602,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Just not cute. i don't know how else to describe this top. i am a 34dd and ordered a large. it fit and was comfortable but the peplum had way too much fabric it actually made me look much bigger than i am. i would possibly have tried a medi...",
+      "true_label": "negative",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.6511,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "First of all, this is not pullover styling. there is a side zipper. i wouldn't have purchased it if i knew there was a side zipper because i have a large bust and side zippers are next to impossible for me.\n\nsecond of all, the tulle feels a...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.8299,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This tunic is a perfect length for leggings. the mauve color got rave reviews on my first wearing. and the mixed media and asymmetrical styling gave the garment a unique appeal and made it quite flattering. however, when i wore it a second ...",
+      "true_label": "negative",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.506,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This was completely different than i expected. the xs/s was so large that it looked messy. unfortunately i had to return it.",
+      "true_label": "negative",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.5191,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I was planning on wearing this at the office but it looks like a maternity blouse. not flattering at all. i loved the concept.. silky, loose fitting, professional.. but they didn't succeed. its a big mess. return.",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.7793,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "And this one proved to be no different. the short end of it; this dress is pretty much super thick, heavy linen with a rope like collar (the supposed embroidery you see), and there is no lining, but completely unnecessary pockets. i'm typic...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.8,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I found this piece very boxy and not very feminine. i tried to make it work but i just wasn't feeling it the material is thin and the design is boring. unfort, it wasn't for me.",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.8713,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I'm happy the other reviewers made this dress work because it looked terrible on me. i'm 5,9\" and 128 lbs and it made me look like i had gained 25 lbs. as others have said, the pockets make the dress even worse-it's very hard to get them to...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.6752,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Loved the material and the style. unfortunately, my fears came true when i received this swimsuit, and there wasn't enough support despite a review i had read. as a 36d, i thought the halter would be enough support, however, the material is...",
+      "true_label": "negative",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.7632,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I was so excited to get this robe in the mail but was beyond disappointed when i opened the package. the fabric is extremely stiff and thin. the fabric felt like something curtains would be made out of and the white background was see throu...",
+      "true_label": "negative",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.8831,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This vest looked so cute online. what you can't see however, is the vertical seaming under the arms does not have any fringe (about 3\" wide). that material in the seaming area looked like cheap polyester and it pulled slightly near the side...",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.5573,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I purchased this dress in my usual petite size 2. it fit me quite well for the most part, a bit tight around the armpit area but the major issue for me was with the front of the dress. there was a weird pocket of extra fabric under my chest...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.8753,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I love the look and fabric of this skirt. it also falls at a very nice, flattering length around the knee. what did not work for me was the waist. the stretchy waist looked cheap, and i do not have a flat stomach, so it made me look like i ...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.4854,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I love these pants but be care when you do laundry. the dye transferred to another pair of pilcro chinos that was a little lighter color. very frustrating. label mentioned it but i only noticed after it happened because the colors are both ...",
+      "true_label": "neutral",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.4674,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "The top is really cute, but it's see through and the material doesn't seem like the highest quality. definitely not worth the price.",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.7821,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I purchased this for a very good price and i typically love maeve... should have been a win-win. the fabric is thin and slinky in the most unfortunate way. it made finding appropriate undergarments very difficult. i had to add a slip (that ...",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.4206,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I am so in love with this skirt, but unfortunately it runs at least one size small...since i am a 16 there is no sizing up. the color, quality, and style are perfection but i would say this runs as more true to junior's sizing than a regula...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.6192,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This is a very fetching little dress but the details of the fit, as described by other reviewers, is slightly off. i am 34d 5'5 and 140 lbs. the top fits perfectly but has an odd gap at the button placket. the fabric is nice enough but not ...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.4445,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This dress is very cute on. very flouncy. i know it looks like a gingham dress, but it's a more like a silk dress with a gingham pattern. the one issue i had was that it ballooned out at the back where you tied it on any size (bug or small)...",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.4072,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "The fabric is great quality but it stretches too much around the waist making it look a little awkward. other than that the quality is good.",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.4859,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I was wondering whether to purchase this top and decided last weekend during the 20% off event, i would splurge!!! i got the m as i'm tall (5'10\") and it does look a little strange on the arms atleast on my body. the sleeve is cut too high ...",
+      "true_label": "neutral",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.5027,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Loved almost everything about this top. the colors are great, comfortable fit, but the length was a little too long for my 5'4 frame. i also wasn't a big fan of the large side slit. i would still recommend this great top.",
+      "true_label": "neutral",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.6974,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This romper is extremely well made and the colors are even more beautiful in person.  however, i found it to run extremely short in the torso.  i couldn't get my arms through the sleeves after stepping into it without ripping the garment.  ...",
+      "true_label": "neutral",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.4362,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Beautiful - ordered a s, i wear a 2 in most retailer items. hand washed in cold water, shrunk inches, yes inches! love maeve clothing, this shirt is gorgeous. before hand washing in the sink, it was large and flowy. now it barely fits.",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.4249,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I was really pulling for this dress to work because it's beautiful, however the neckline is cut so extremely low that i had to return. it's much higher on the model than in real life. the petite length was still far too long, so additional ...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.7071,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This dress is everything i hoped it would be--bright, colorful, quality jacquard, classic silhouette. unfortunately it runs small up top on the bust and i couldn't even zip it up all the way. returning :(",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.4809,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I nearly always wear a size small, and sometimes even a small is too large. not in this case; this top is extremely snug. i would not be able to wear this, and i would've returned for a larger size but the ivory color was a little too yello...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.4572,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This beauty caught my eye online and i was excited to see it in store. the coloring is lovely, but it was too short for me (5'7\") and just meh...and it was only on for a second before it started itching. sadly, too, the sleeves were all str...",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.4584,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Unfortunately, this is a lot more boxy in person than it shows on the model. it hung on me like a potato sack. also, the color isn't the rich red it shows but more of an orangey rust.",
+      "true_label": "neutral",
+      "ml_prediction": "negative",
+      "ml_confidence": 0.6369,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Beautiful dress but the fit was off for me. overall this is good quality with beautiful lace detail. as the other reviewer mentioned the cutout in the back is very cute. i wanted to love this dress but i found it to run large in the top. i'...",
+      "true_label": "neutral",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.6706,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "These jeans have been the best pair of jeans i have ever worn. you could practically sleep in them, they are so comfortable, brushed softness, and stretch easily. they hug your body in a flattering way, that these jeans are worth the money ...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.711,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I love love love this dress..it's a quality well fitting jean dress..that you can dress up or down..the top portion dies run small..so of you are busy you might want to stay away from this dress..",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.9074,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I agree with the other viewers that this cardigan is significantly better looking in person. i am 5'7\" 126 lbs and bought the medium. it is more fitted than how it is on the model. it keeps its shape after multiple wears and is very comfort...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8487,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I am 5'0\", 109lbs, 32d, and the 0 petite fit tts. the fabric is comfortable and the dress well made. my only complaint would be that the picture of the model and the dress i have in my possession do not have the same coloured slip. my dress...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.4188,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I loved this top . it is beautiful.",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.7508,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "The retailer store by me only carried these in the petites, but i've learned to always snag a petite just to see because sometimes the petites fit just as well, if not better, depending on the length of the outfit!\r\n______________\r\npros:\r\n-...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8668,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "The material is velvety smooth, and not quite so pink as pictured on the website. more of a dusty brown rose. well made, nice fit. flattering on my petite frame. a wonderful third piece to complete or elevate an outfit.",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.7288,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Super cute! no complaints! fun print! light weight soft material!",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.7298,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I'm keeping this cute and fun dress but i agree that the top is tricky if you have a larger bust or shoulders. i got my tts 6 and am a 32dd with broad shoulders and can wear it but it's snug. the top would probably look better in an 8 but t...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.4817,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "True to size so great fit from top to bottom. i am 5'5'' and it hits my hips at just the right spot - not too high or too low. it also does not flare out too much so it will not give off the impression that you have something to hide in the...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.7222,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "These are some of the cutest jeans i've seen in a while. i ordered my usual size 28 and they were too big. i'm 5'9\" and about 140 lbs. i always were a 28! i reordered the 27, though, and they fit perfectly. the only disappointment was they ...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.6737,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I received tons of compliments on this dress. the print is fun and works well with the modest shape. i love the high neckline and the long hem. it's different and cool.\nmy only complaint: the arm holes fall super low. i didn't realize until...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8711,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I was shopping for a holiday outfit today at my retailer store, and my sales associate suggested i try on this top. i have lo idea where it was on the store l, yet it's a very pretty top that stands out when you have it on. i took this in a...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.6436,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I was so excited to receive this dress! it even has embroidered loops on the hem of the slip underneath which was such a cute detail. it's very pretty on. that being said, i ordered a size 4 which fit me perfectly (150 lbs) but ladies, i do...",
+      "true_label": "positive",
+      "ml_prediction": "neutral",
+      "ml_confidence": 0.6872,
+      "ml_correct": false,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This top is really beautiful. my girlfriend saw it on a rack outside the dressing room, or i would not have seen it. i tried it on, and loved it instantly. it does run a bit big, and i ordered the extra small to make sure which one would wo...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.7342,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This is a great cover-up or tunic over leggings or capris. i am 5 foot two and it comes to my knee",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8827,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "Such a beautiful, well-made dress! the color of the dress is slightly more pink in person -- a very pale pink. the lining is an off-white color. it fits very well, aside from being a bit long (i'm 5' and ordered the xxs petite). so glad pap...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8508,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I love this skirt - fits great, snug but comfortable and the length is perfect for wearing with ankle strap sandals. the material is soft and hangs nicely. my new favorite skirt. i am 5'8 and curvy - got the large, which was perfect for my ...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.9948,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "This is a great little top. colors are beautiful and more vibrant in real life. ordered size large and the fit is the same as the model. you could probably size down. armholes are a bit large but am picky about that area and i can work with...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8063,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    },
+    {
+      "text": "I am so happy i splurged and bought these jeans. based on the other reviewer, i ordered one size up, and they fit perfectly. i'm 5'8 and appreciate the longer inseam. i can't wear a wedge heel or anything with them, but with a flat on they ...",
+      "true_label": "positive",
+      "ml_prediction": "positive",
+      "ml_confidence": 0.8738,
+      "ml_correct": true,
+      "llm_prediction": null,
+      "llm_correct": null
+    }
+  ]
+}

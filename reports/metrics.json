@@ -1,0 +1,494 @@
+{
+  "model_version": "tfidf-logreg-bigram_keep_punct_balanced",
+  "selected_config": {
+    "name": "bigram_keep_punct_balanced",
+    "remove_punctuation": false,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "class_weight": "balanced",
+    "c_value": 1.0,
+    "max_features": 25000,
+    "min_df": 2,
+    "stop_words": null,
+    "random_seed": 42
+  },
+  "dataset_split": {
+    "total_deduplicated_rows": 22634,
+    "train_rows": 18107,
+    "test_rows": 4527,
+    "train_distribution": {
+      "positive": 13954,
+      "neutral": 2258,
+      "negative": 1895
+    },
+    "test_distribution": {
+      "positive": 3488,
+      "neutral": 565,
+      "negative": 474
+    },
+    "manual_eval_sample_rows": 60
+  },
+  "cv_ablation_results": [
+    {
+      "name": "unigram_keep_punct_default_weight",
+      "remove_punctuation": false,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "class_weight": "none",
+      "c_value": 1.0,
+      "cv_folds": 5,
+      "cv_macro_f1_mean": 0.5788,
+      "cv_macro_f1_std": 0.0079
+    },
+    {
+      "name": "bigram_keep_punct_default_weight",
+      "remove_punctuation": false,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "none",
+      "c_value": 1.0,
+      "cv_folds": 5,
+      "cv_macro_f1_mean": 0.5756,
+      "cv_macro_f1_std": 0.0051
+    },
+    {
+      "name": "bigram_keep_punct_balanced",
+      "remove_punctuation": false,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "c_value": 1.0,
+      "cv_folds": 5,
+      "cv_macro_f1_mean": 0.6368,
+      "cv_macro_f1_std": 0.0076
+    },
+    {
+      "name": "bigram_strip_punct_balanced",
+      "remove_punctuation": true,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "c_value": 1.0,
+      "cv_folds": 5,
+      "cv_macro_f1_mean": 0.6357,
+      "cv_macro_f1_std": 0.0077
+    },
+    {
+      "name": "bigram_keep_punct_balanced_c05",
+      "remove_punctuation": false,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "class_weight": "balanced",
+      "c_value": 0.5,
+      "cv_folds": 5,
+      "cv_macro_f1_mean": 0.635,
+      "cv_macro_f1_std": 0.0075
+    }
+  ],
+  "test_metrics": {
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy": 0.7935,
+    "macro_precision": 0.6031,
+    "macro_recall": 0.6512,
+    "macro_f1": 0.6217,
+    "weighted_f1": 0.8087,
+    "confusion_matrix": [
+      [
+        279,
+        161,
+        34
+      ],
+      [
+        165,
+        280,
+        120
+      ],
+      [
+        115,
+        340,
+        3033
+      ]
+    ],
+    "classification_report": {
+      "negative": {
+        "precision": 0.4991055456171735,
+        "recall": 0.5886075949367089,
+        "f1-score": 0.5401742497579864,
+        "support": 474.0
+      },
+      "neutral": {
+        "precision": 0.3585147247119078,
+        "recall": 0.49557522123893805,
+        "f1-score": 0.4160475482912333,
+        "support": 565.0
+      },
+      "positive": {
+        "precision": 0.9516786946972075,
+        "recall": 0.869552752293578,
+        "f1-score": 0.9087640449438202,
+        "support": 3488.0
+      },
+      "accuracy": 0.7934614535012149,
+      "macro avg": {
+        "precision": 0.603099655008763,
+        "recall": 0.6512451894897416,
+        "f1-score": 0.6216619476643467,
+        "support": 4527.0
+      },
+      "weighted avg": {
+        "precision": 0.8302611299290099,
+        "recall": 0.7934614535012149,
+        "f1-score": 0.8086764850748569,
+        "support": 4527.0
+      }
+    }
+  },
+  "group_split_check": {
+    "group_column": "Clothing ID",
+    "train_rows": 18194,
+    "test_rows": 4440,
+    "accuracy": 0.8142,
+    "macro_f1": 0.6385,
+    "weighted_f1": 0.8258
+  },
+  "performance": {
+    "training_time_seconds": 7.871,
+    "test_inference_total_ms": 1982.71,
+    "avg_inference_latency_ms": 0.438
+  },
+  "top_terms_per_class": {
+    "negative": [
+      [
+        "unflattering",
+        2.9952
+      ],
+      [
+        "disappointed",
+        2.867
+      ],
+      [
+        "awful",
+        2.8522
+      ],
+      [
+        "looked",
+        2.6453
+      ],
+      [
+        "cheap",
+        2.625
+      ],
+      [
+        "was",
+        2.4768
+      ],
+      [
+        "huge",
+        2.3879
+      ],
+      [
+        "poor",
+        2.3726
+      ],
+      [
+        "back",
+        2.3545
+      ],
+      [
+        "not",
+        2.3505
+      ],
+      [
+        "even",
+        2.2782
+      ],
+      [
+        "horrible",
+        2.2123
+      ]
+    ],
+    "neutral": [
+      [
+        "however",
+        3.2337
+      ],
+      [
+        "however the",
+        1.9947
+      ],
+      [
+        "not flattering",
+        1.9333
+      ],
+      [
+        "color and",
+        1.9079
+      ],
+      [
+        "if",
+        1.8243
+      ],
+      [
+        "is cute",
+        1.7831
+      ],
+      [
+        "unfortunately",
+        1.6862
+      ],
+      [
+        "it just",
+        1.6849
+      ],
+      [
+        "returning it",
+        1.6725
+      ],
+      [
+        "like the",
+        1.6178
+      ],
+      [
+        "not worth",
+        1.5392
+      ],
+      [
+        "just ok",
+        1.4945
+      ]
+    ],
+    "positive": [
+      [
+        "love",
+        4.1743
+      ],
+      [
+        "perfect",
+        3.9918
+      ],
+      [
+        "comfortable",
+        3.5875
+      ],
+      [
+        "great",
+        3.5023
+      ],
+      [
+        "little",
+        3.0921
+      ],
+      [
+        "not too",
+        2.6828
+      ],
+      [
+        "fits",
+        2.6527
+      ],
+      [
+        "perfectly",
+        2.4663
+      ],
+      [
+        "love this",
+        2.2678
+      ],
+      [
+        "with",
+        2.2663
+      ],
+      [
+        "soft",
+        2.2326
+      ],
+      [
+        "compliments",
+        2.1896
+      ]
+    ]
+  },
+  "error_examples": [
+    {
+      "text": "Great item and very feminine. can be dressed up or down and fits true to size.",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.9915,
+      "probabilities": {
+        "negative": 0.0029,
+        "neutral": 0.0056,
+        "positive": 0.9915
+      }
+    },
+    {
+      "text": "This lift weight cardigan is true to size, perfect for fall or spring. colors are quite nice, especially the little pops of orange.",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.9411,
+      "probabilities": {
+        "negative": 0.006,
+        "neutral": 0.0529,
+        "positive": 0.9411
+      }
+    },
+    {
+      "text": "I love this tank, it is so comfortable but it does have its flaws. it rolls up every time i walk or do anything, it becomes very bothersome.",
+      "true_label": "negative",
+      "predicted_label": "positive",
+      "confidence": 0.9296,
+      "probabilities": {
+        "negative": 0.0241,
+        "neutral": 0.0463,
+        "positive": 0.9296
+      }
+    },
+    {
+      "text": "I bought this in navy and love the multi textures and look. i'm happy it was on sale because it is so cute but i would not have paid full price on it. it runs small. i plan on wearing it for casual errand days.",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.9222,
+      "probabilities": {
+        "negative": 0.0225,
+        "neutral": 0.0553,
+        "positive": 0.9222
+      }
+    },
+    {
+      "text": "First, it's huge. i'm not big busted but it's so roomy that i looked like i was pregnant. not exactly what i was going for. nice color and soft fabric but would only work if you plan to tuck it in--and i'm short waisted so no tucking for me. back it went.",
+      "true_label": "negative",
+      "predicted_label": "neutral",
+      "confidence": 0.8923,
+      "probabilities": {
+        "negative": 0.0849,
+        "neutral": 0.8923,
+        "positive": 0.0228
+      }
+    },
+    {
+      "text": "I was very excited to get this but very disappointed once it arrived. the fabric on the back is thin and clingy. i think you'd have to wear a slip underneath. cute design on the front but sadly it's going back.",
+      "true_label": "neutral",
+      "predicted_label": "negative",
+      "confidence": 0.8873,
+      "probabilities": {
+        "negative": 0.8873,
+        "neutral": 0.1105,
+        "positive": 0.0023
+      }
+    },
+    {
+      "text": "It's a beautiful lace designed tank top in a vibrant navy blue; however, the lace on the hemlines were snagged.  the top was much shorter than i had anticipated.  i'm returning it to the store, unfortunately.",
+      "true_label": "negative",
+      "predicted_label": "neutral",
+      "confidence": 0.8847,
+      "probabilities": {
+        "negative": 0.1034,
+        "neutral": 0.8847,
+        "positive": 0.0119
+      }
+    },
+    {
+      "text": "I really want to love this shirt, but the small is just way too big on me. for reference, i'm a 32d (which is why i didn't want to size down much more than a small), 5'6' and 125 and i'm drowning in this. i'm going to try it with different bottoms and ultimately will keep it because i do love the qu...",
+      "true_label": "positive",
+      "predicted_label": "neutral",
+      "confidence": 0.884,
+      "probabilities": {
+        "negative": 0.0357,
+        "neutral": 0.884,
+        "positive": 0.0802
+      }
+    },
+    {
+      "text": "I bought this in black. it's a great long length. i have long arms so the sleeve length is great. it's really soft. only issue is seems to sag a little in the middle instead of being flowy. overall a good tunic.",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.8787,
+      "probabilities": {
+        "negative": 0.0156,
+        "neutral": 0.1057,
+        "positive": 0.8787
+      }
+    },
+    {
+      "text": "I had high hopes with the other positive reviews, but it didn't work on me. nice stretchy fabric and nice length but it was bunchy in the front and didn't lay well, and didn't do my bust any favors. maybe better on those less pear shaped. hopeless on me.",
+      "true_label": "negative",
+      "predicted_label": "neutral",
+      "confidence": 0.8723,
+      "probabilities": {
+        "negative": 0.0792,
+        "neutral": 0.8723,
+        "positive": 0.0484
+      }
+    },
+    {
+      "text": "This is a very comfortable shirt    great basic to have in the wardrobe    it runs a little high on the sides",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.8665,
+      "probabilities": {
+        "negative": 0.04,
+        "neutral": 0.0934,
+        "positive": 0.8665
+      }
+    },
+    {
+      "text": "Got these in the red brick color, and unfortunately had to send them back. these are really cute and i loved the color and pattern, but they ran very small, and the cut between the legs and hips was odd. this may not have been a problem had i gone up at least one size. best to try them on if possibl...",
+      "true_label": "positive",
+      "predicted_label": "neutral",
+      "confidence": 0.8615,
+      "probabilities": {
+        "negative": 0.1024,
+        "neutral": 0.8615,
+        "positive": 0.0361
+      }
+    },
+    {
+      "text": "This is an easy-going weekend piece. it wrinkles a bit easily but it's comfy and swingy. i was a little confused about how to wear the shirt due to the open lace pattern (nude bra or nude cami?) i'm still not sure if it's appropriate to wear without a cami",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.8586,
+      "probabilities": {
+        "negative": 0.0568,
+        "neutral": 0.0846,
+        "positive": 0.8586
+      }
+    },
+    {
+      "text": "Overall construction/craftmanship of skirt is poor- the dots were sewn in on the seam- some dots didn't lay flat on side by seam- looked like some dots were missing around the top part of skirt in back- ( very disappointed in the quality from retailer- my last 3 or so orders have been similar compla...",
+      "true_label": "neutral",
+      "predicted_label": "negative",
+      "confidence": 0.849,
+      "probabilities": {
+        "negative": 0.849,
+        "neutral": 0.1402,
+        "positive": 0.0108
+      }
+    },
+    {
+      "text": "This is a beautiful and warm sweater, well cut and easy to dress up or down. the biggest problem is the extreme shedding which looks messy against darker clothing, especially against wool or cashmere winter coats.",
+      "true_label": "neutral",
+      "predicted_label": "positive",
+      "confidence": 0.8482,
+      "probabilities": {
+        "negative": 0.0415,
+        "neutral": 0.1103,
+        "positive": 0.8482
+      }
+    }
+  ]
+}

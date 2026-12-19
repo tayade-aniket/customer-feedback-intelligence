@@ -1,0 +1,242 @@
+{
+  "method": "TF-IDF + NMF",
+  "n_topics": 8,
+  "documents_fitted": 18107,
+  "mean_umass_coherence": -2.3799,
+  "redundancy": {
+    "mean_pairwise_jaccard": 0.0188,
+    "max_pairwise_jaccard": 0.0526,
+    "most_similar_pair": {
+      "topic_a": 0,
+      "topic_b": 2,
+      "jaccard_overlap": 0.0526
+    }
+  },
+  "reconstruction_error": 131.4763,
+  "topics": [
+    {
+      "topic_id": 0,
+      "auto_label": "Fit / Look / Fabric",
+      "top_terms": [
+        "fit",
+        "look",
+        "fabric",
+        "waist",
+        "petite",
+        "back",
+        "much",
+        "short",
+        "length",
+        "made"
+      ],
+      "document_count": 2871,
+      "share_pct": 15.86,
+      "umass_coherence": -2.1104,
+      "representative_reviews": [
+        "I really love the pattern and the look on the model, and i thought i would love it. i ordered online, so i did not try on in store. when i tried it on, it has way too much fabric around the waist and skirt. it is thick fabric as well, and has a lining, and the waist has extra fabric for the design, and it has pockets, ...",
+        "I'm surprised other reviewers loved this one so much. it's completely different then how it looks on the model. it's much shorter, which others do mention, but it flares a lot. enough to feel maternity-ish on me. it looks fitted on the model. maybe it's my shape, i have a short torso and carry weight in my hips. i orde...",
+        "Immediately loved this when i saw it online and even more in person. i'm only 5'1' so i tried the petite sizing first but ended up buying the regular in an xs for the slightly longer length. the regular fit me like the model in length and i probably could have taken the xxs except the sleeves were too narrow in that si...",
+        "I tried this skirt in my usual size s, and although it fit, it was too short for my liking and made my hips look wide b/c of the way it billowed out. the size m looked much better- hit me right below the knee in the front. (i'm 5'2\") my skirt is much more high-low than the picture. also, it sits much lower on my waist,..."
+      ]
+    },
+    {
+      "topic_id": 1,
+      "auto_label": "Dress / Beautiful / Flattering",
+      "top_terms": [
+        "dress",
+        "beautiful",
+        "flattering",
+        "down",
+        "dress down",
+        "perfect",
+        "slip",
+        "summer",
+        "beautiful dress",
+        "dresses"
+      ],
+      "document_count": 3117,
+      "share_pct": 17.21,
+      "umass_coherence": -2.8457,
+      "representative_reviews": [
+        "I love this dress!",
+        "Love this dress !!",
+        "Love  this dress, beautiful!",
+        "This dress is so versatile. great summer wear!"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "auto_label": "Jeans / Comfortable / Pants",
+      "top_terms": [
+        "jeans",
+        "comfortable",
+        "pants",
+        "super",
+        "perfect",
+        "cute",
+        "fit",
+        "pair",
+        "soft",
+        "skinny"
+      ],
+      "document_count": 2644,
+      "share_pct": 14.6,
+      "umass_coherence": -2.0041,
+      "representative_reviews": [
+        "Love these jeans.",
+        "I love this tee. really comfortable and super cute too!",
+        "Great with leggings and skinny jeans! it's comfortable too!",
+        "These pants fit well, are cute, and are comfortable. they are a nice alternative to jeans."
+      ]
+    },
+    {
+      "topic_id": 3,
+      "auto_label": "True / True Size / Size",
+      "top_terms": [
+        "true",
+        "true size",
+        "size",
+        "fits",
+        "fits true",
+        "fit true",
+        "runs true",
+        "fit",
+        "perfectly",
+        "fits perfectly"
+      ],
+      "document_count": 1252,
+      "share_pct": 6.91,
+      "umass_coherence": -2.5201,
+      "representative_reviews": [
+        "Very cute!! true to size",
+        "Very cute, and well made. fits true to size.",
+        "Love the fabric, fits true to size, great quality.",
+        "Great tank to wear to work or a night out. fits true to size."
+      ]
+    },
+    {
+      "topic_id": 4,
+      "auto_label": "Top / Shirt / Cute",
+      "top_terms": [
+        "top",
+        "shirt",
+        "cute",
+        "white",
+        "see",
+        "through",
+        "pretty",
+        "back",
+        "see through",
+        "tank"
+      ],
+      "document_count": 2835,
+      "share_pct": 15.66,
+      "umass_coherence": -2.191,
+      "representative_reviews": [
+        "Love this top!",
+        "Love this top-that simple",
+        "The white is completely sheer. i am so tired of see through shirts!! even at the sale on top of sale prices, i wouldn't recommend this shirt. if the fabric weren't sheer it would be a very comfy shirt with a cute back. but it just looks silly with a tank top under it, the cotton just doesn't lay right.",
+        "The front of this top is pretty thin and you can see through it"
+      ]
+    },
+    {
+      "topic_id": 5,
+      "auto_label": "Small / Large / Medium",
+      "top_terms": [
+        "small",
+        "large",
+        "medium",
+        "runs",
+        "size",
+        "down",
+        "big",
+        "run",
+        "size down",
+        "runs large"
+      ],
+      "document_count": 2166,
+      "share_pct": 11.96,
+      "umass_coherence": -1.8909,
+      "representative_reviews": [
+        "Very comfortable. runs a little large. purchased a medium and probably should have gone with a small.",
+        "I love this dress, but have found that this brand runs large. i'd order a size down.",
+        "This is a nice top but it runs very large. the small was still too large for me. hoping they have this in xs.",
+        "I love the overall design of the top. the embroidery is very nice as well. i would agree with the past reviews that it runs large. i am between a small and medium, so i ordered the small."
+      ]
+    },
+    {
+      "topic_id": 6,
+      "auto_label": "Sweater / Color / Soft",
+      "top_terms": [
+        "sweater",
+        "color",
+        "soft",
+        "beautiful",
+        "fall",
+        "warm",
+        "blue",
+        "green",
+        "looks",
+        "sleeves"
+      ],
+      "document_count": 2428,
+      "share_pct": 13.41,
+      "umass_coherence": -2.6211,
+      "representative_reviews": [
+        "This sweater is very comfy and looks great with tighter leggins. beautiful color",
+        "This sweater is gorgeous. it is soft and i love the button detail down the sides of the sleeves. i would have loved the blue color but it was sold out, so i settled for the soft peach color. it is a very pretty sweater and looks nice on.",
+        "Great sweater to brighten those gloomy winter days. this is a beautiful sweater, soft, colorful. perfect.",
+        "Loved this sweater but too boxy"
+      ]
+    },
+    {
+      "topic_id": 7,
+      "auto_label": "Compliments / Many / Many Compliments",
+      "top_terms": [
+        "compliments",
+        "many",
+        "many compliments",
+        "received",
+        "received many",
+        "time",
+        "first",
+        "lots compliments",
+        "lots",
+        "first time"
+      ],
+      "document_count": 794,
+      "share_pct": 4.39,
+      "umass_coherence": -2.8559,
+      "representative_reviews": [
+        "I have received so many compliments. it's my favorite",
+        "Such a festive sweater and i've received many compliments anytime i wear it. unique and fun to wear!",
+        "This oversized coat is fabulous! i've received so many compliments on it.",
+        "Love this so much! i have received so manu compliments!"
+      ]
+    }
+  ],
+  "topic_count_comparison": [
+    {
+      "n_topics": 6,
+      "mean_umass_coherence": -2.3551,
+      "mean_pairwise_jaccard": 0.0359,
+      "max_pairwise_jaccard": 0.1111,
+      "reconstruction_error": 131.8276
+    },
+    {
+      "n_topics": 8,
+      "mean_umass_coherence": -2.3799,
+      "mean_pairwise_jaccard": 0.0188,
+      "max_pairwise_jaccard": 0.0526,
+      "reconstruction_error": 131.4763
+    },
+    {
+      "n_topics": 10,
+      "mean_umass_coherence": -2.521,
+      "mean_pairwise_jaccard": 0.0188,
+      "max_pairwise_jaccard": 0.1111,
+      "reconstruction_error": 131.1269
+    }
+  ],
+  "selection_note": "Selected k=8 topics to balance distinct theme coverage against term redundancy and human readability."
+}
